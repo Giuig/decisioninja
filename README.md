@@ -15,7 +15,7 @@ Decision-making app built with Flutter. Roll dice, use the pointer, or flip a co
 
 ## Try it Online
 
-**[Launch decisioninja](https://giuig.github.io/decisioninja/)**
+[![Launch decisioninja](https://img.shields.io/badge/Launch%20decisioninja-AD4567?style=for-the-badge)](https://giuig.github.io/decisioninja/)
 
 
 ## Download
