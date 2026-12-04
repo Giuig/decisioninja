@@ -1,9 +1,22 @@
+<img src="metadata/android/en-US/images/icon.png" alt="decisioninja app icon" align="right" width="96">
+
 # decisioninja
 
 [![Release](https://img.shields.io/github/v/release/Giuig/decisioninja)](https://github.com/Giuig/decisioninja/releases/latest)
 
 Decision-making app built with Flutter. Roll dice, use the pointer, or flip a coin — let the ninja decide.
 
+
+<br clear="all">
+
+## Screenshots
+
+<p align="center">
+<img src="metadata/android/en-US/images/phoneScreenshots/01_choice.png" alt="Left or right" title="Left or right" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/02_dice.png" alt="Roll dice, D4 to D20" title="Roll dice, D4 to D20" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/03_pointer.png" alt="Spin the pointer" title="Spin the pointer" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/04_ninja.png" alt="Pick from your own list" title="Pick from your own list" width="200">
+</p>
 
 ## Features
 
