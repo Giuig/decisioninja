@@ -1,0 +1,4 @@
+The Ninja page is now a quick list: type an option and add it, instead of a dialog for each one
+The main action on each tab is a filled button, so it is visible on the dark theme, and disabled buttons look disabled
+The unpicked left/right, yes/no and heads/tails icons and the pointer arrow are a readable grey in both themes
+Monochrome launcher icon, so Android 13 and later can theme it with your wallpaper
