@@ -23,6 +23,7 @@ Decision-making app built with Flutter. Roll dice, use the pointer, or flip a co
 - **Binary Decisions** — choose between Left/Right, Yes/No, or Heads/Tails
 - **Dice Roller** — roll dice with various sides (D4, D6, D8, D10, D12, D20)
 - **Pointer** — classic spinner for yes/no decisions
+- **Ninja** — add your own options, or paste a comma-separated list, and let the ninja choose
 - **Material You** — dynamic color theming, light and dark mode
 - **Google-Free** — no Google Play Services required, fully FOSS
 
