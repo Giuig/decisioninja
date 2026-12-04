@@ -1,1 +1,1 @@
-Random decision maker with dice, coin, pointer wheel, and binary choice
+Random decision maker with dice, coin flip, pointer, and your own lists

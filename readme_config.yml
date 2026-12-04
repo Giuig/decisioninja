@@ -13,8 +13,9 @@ build_commands: |
 features:
   - "**Binary Decisions** — choose between Left/Right, Yes/No, or Heads/Tails"
   - "**Dice Roller** — roll dice with various sides (D4, D6, D8, D10, D12, D20)"
-  - "**Pointer** — classic spinner for yes/no decisions"
+  - "**Pointer** — spin an arrow and go whichever way it points"
   - "**Ninja** — add your own options, or paste a comma-separated list, and let the ninja choose"
+  - "**Stats** — a chart of how many decisions you've made in each mode"
   - "**Material You** — dynamic color theming, light and dark mode"
   - "**Google-Free** — no Google Play Services required, fully FOSS"
 kofi_url: https://ko-fi.com/giuig
@@ -22,6 +23,11 @@ kofi_description: "I make FOSS apps in my free time, a coffee would help me keep
 
 # App icon, floated right of the title in the README.
 icon: metadata/android/en-US/images/icon.png
+
+# The launch button carries the PWA mark. Measured 2026-12-04: the deployed
+# build fires beforeinstallprompt with platforms ["web"], so Chrome offers to
+# install it. See generate_readme.py for why no service worker is involved.
+pwa: true
 
 # The Fastlane metadata files any store listing would serve — the README adds no
 # image files of its own. All four are shown: each is a different decision mode
@@ -35,6 +41,6 @@ screenshots:
   - file: metadata/android/en-US/images/phoneScreenshots/02_dice.png
     caption: "Roll dice, D4 to D20"
   - file: metadata/android/en-US/images/phoneScreenshots/03_pointer.png
-    caption: "Spin the pointer"
+    caption: "Let the arrow decide"
   - file: metadata/android/en-US/images/phoneScreenshots/04_ninja.png
     caption: "Pick from your own list"
