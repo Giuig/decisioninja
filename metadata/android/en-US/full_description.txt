@@ -2,12 +2,11 @@ Decisioninja is a minimalist random decision maker app with Material You design.
 
 Features:
 
-- Dice roller (1-6 dice, custom die sizes)
-- Coin flip with animated flip
-- Random pointer wheel for choices
-- Binary choice picker (Yes/No, Heads/Tails, etc.)
+- Dice roller (1-9 dice, from D4 to D20)
+- Pointer: spin an arrow and go whichever way it points
+- Binary choice picker: Left/Right, Yes/No, or an animated coin flip
 - Your own list of options: type or paste them, and let the ninja choose
-- History of recent decisions
+- Stats chart of how many decisions you've made in each mode
 - Beautiful Material You theming (dynamic colors)
 - Dark and light mode support
 - Fully localized (English, Italian, French, German, Spanish, Japanese)
