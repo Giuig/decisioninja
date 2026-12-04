@@ -14,7 +14,7 @@ Decision-making app built with Flutter. Roll dice, use the pointer, or flip a co
 <p align="center">
 <img src="metadata/android/en-US/images/phoneScreenshots/01_choice.png" alt="Left or right" title="Left or right" width="200">
 <img src="metadata/android/en-US/images/phoneScreenshots/02_dice.png" alt="Roll dice, D4 to D20" title="Roll dice, D4 to D20" width="200">
-<img src="metadata/android/en-US/images/phoneScreenshots/03_pointer.png" alt="Spin the pointer" title="Spin the pointer" width="200">
+<img src="metadata/android/en-US/images/phoneScreenshots/03_pointer.png" alt="Let the arrow decide" title="Let the arrow decide" width="200">
 <img src="metadata/android/en-US/images/phoneScreenshots/04_ninja.png" alt="Pick from your own list" title="Pick from your own list" width="200">
 </p>
 
@@ -22,14 +22,15 @@ Decision-making app built with Flutter. Roll dice, use the pointer, or flip a co
 
 - **Binary Decisions** — choose between Left/Right, Yes/No, or Heads/Tails
 - **Dice Roller** — roll dice with various sides (D4, D6, D8, D10, D12, D20)
-- **Pointer** — classic spinner for yes/no decisions
+- **Pointer** — spin an arrow and go whichever way it points
 - **Ninja** — add your own options, or paste a comma-separated list, and let the ninja choose
+- **Stats** — a chart of how many decisions you've made in each mode
 - **Material You** — dynamic color theming, light and dark mode
 - **Google-Free** — no Google Play Services required, fully FOSS
 
 ## Try it Online
 
-[![Launch decisioninja](https://img.shields.io/badge/Launch%20decisioninja-AD4567?style=for-the-badge)](https://giuig.github.io/decisioninja/)
+[![Launch decisioninja](https://img.shields.io/badge/Launch%20decisioninja-AD4567?style=for-the-badge&logo=pwa)](https://giuig.github.io/decisioninja/)
 
 
 ## Download
